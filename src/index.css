@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+
+  font-family: "Inter", sans-serif;
+  font-style: normal;
+}
+
+:root {
+  --font-heading-size: 24px;
+  --font-heading-weight: 600;
+  --font-manrope-family: 'Manrope', sans-serif;
+
+  --color-red: #FCE8E8;
+  --color-red-text: #AC0622;
+
+  --color-orange: #FCEFE8;
+  --color-orange-text: #AC3E06;
+
+  --color-blue: #E8F2FC;
+  --color-blue-text: #0060E6;
+
+  --color-green: #E8FCF4;
+  --color-green-text: #0A7649;
+}

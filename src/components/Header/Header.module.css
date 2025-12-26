@@ -1,0 +1,13 @@
+.header {
+    margin: 15px auto;
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.name {
+    font-size: var(--font-heading-size);
+    font-weight: var(--font-heading-weight);
+}

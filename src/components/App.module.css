@@ -1,0 +1,12 @@
+.score {
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+}
+
+.lessons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}

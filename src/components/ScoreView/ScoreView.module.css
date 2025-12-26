@@ -1,0 +1,58 @@
+.scoreCard {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 16px 0;
+
+    .scoreNumber {
+
+        .scoreCircleOuter {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: conic-gradient(
+                    from 0deg,
+                    var(--fill-color) 0deg,
+                    var(--fill-color) var(--fill-rotation, 0deg),
+                    var(--empty-color) var(--fill-rotation, 0deg),
+                    var(--empty-color) 360deg
+            );
+            position: relative;
+        }
+
+        .scoreCircleInner {
+            position: absolute;
+            top: 4px;
+            left: 4px;
+            width: calc(100% - 8px);
+            height: calc(100% - 8px);
+            border-radius: 50%;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-manrope-family), serif;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+    }
+
+    .scoreText {
+
+        display: flex;
+        flex-direction: column;
+        font-family: var(--font-manrope-family), serif;
+
+        .scoreTextLabel {
+            font-weight: 200;
+            font-size: 12px;
+        }
+
+        .scoreTextPeriod {
+            font-weight: bold;
+            font-size: 16px;
+        }
+    }
+}

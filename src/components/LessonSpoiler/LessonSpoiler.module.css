@@ -1,0 +1,114 @@
+.lesson {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    margin: 0 auto;
+
+    .lessonHeader {
+        border-radius: 8px;
+        font-family: var(--font-manrope-family), sans-serif;
+        font-weight: bold;
+        display: flex;
+        justify-content: space-between;
+        padding: 8px 10px;
+        align-items: center;
+
+        .lesssonHeaderLeft {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+
+            .img {
+                transform: rotate(90deg);
+
+                padding: 8px;
+            }
+        }
+    }
+
+    .header--excellent {
+        background: var(--color-green);
+        color: var(--color-green-text);
+    }
+
+    .header--good {
+        background: var(--color-blue);
+        color: var(--color-blue-text);
+    }
+
+    .header--bad {
+        background: var(--color-orange);
+        color: var(--color-orange-text);
+    }
+
+    .header--poor {
+        background: var(--color-red);
+        color: var(--color-red-text);
+    }
+
+}
+
+.lessonTeam {
+    display: flex;
+    flex-direction: column;
+
+    .lessonRow {
+        border-top: #D5D8DD 1px solid;
+        padding: 4px 8px;
+        display: flex;
+        justify-content: space-between;
+
+        .lessonRowLeft {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            .rowPos {
+                padding: 8px 14px;
+                font-weight: bold;
+                font-family: var(--font-manrope-family), sans-serif;
+                font-size: 16px;
+            }
+
+            .label {
+                display: flex;
+                flex-direction: column;
+                gap: 2px;
+
+                .up {
+                    font-family: var(--font-manrope-family), sans-serif;
+                    font-size: 16px;
+                }
+
+                .down {
+                    font-family: var(--font-manrope-family), sans-serif;
+                    font-size: 14px;
+                    color: #67717E;
+                }
+            }
+        }
+        .bonus {
+            align-self: flex-start;
+            font-family: var(--font-manrope-family), sans-serif;
+            font-weight: bold;
+            font-size: 16px;
+        }
+    }
+}
+
+.--excellent {
+    color: var(--color-green-text);
+}
+
+.--good {
+    color: var(--color-blue-text);
+}
+
+.--bad {
+    color: var(--color-orange-text);
+}
+
+.--poor {
+    color: var(--color-red-text);
+}

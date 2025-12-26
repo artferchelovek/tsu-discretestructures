@@ -1,0 +1,28 @@
+.topic {
+    margin: 0 auto;
+    margin-bottom: 10px;
+    margin-top: 20px;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .topicLabel {
+        font-size: var(--font-heading-size);
+        font-weight: var(--font-heading-weight);
+    }
+
+    .topicLink {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        font-size: 14px;
+        color: var(--color-blue-text);
+        font-family: var(--font-manrope-family), serif;
+        font-weight: bold;
+
+        .topicArrow {
+            padding: 8px;
+        }
+    }
+}
